@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img">
+  <rect width="800" height="800" fill="#f59e0b" opacity="0.12"/>
+  <circle cx="400" cy="360" r="170" fill="#f59e0b" opacity="0.35"/>
+  <text x="400" y="640" text-anchor="middle" font-family="system-ui, sans-serif" font-size="64" fill="#f59e0b">Stagg</text>
+</svg>
